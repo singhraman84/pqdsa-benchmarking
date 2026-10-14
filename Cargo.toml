@@ -1,0 +1,17 @@
+[package]
+name = "pqdsa-benchmarking"
+version = "0.1.0"
+edition = "2024"
+authors = ["Raman Singh, Email: raman.singh@ieee.org and Raman.Singh@uws.ac.uk" ]
+description = "Compare three Post Quantum Digital Signature Algorithms for benchmarking"
+license = "Apache-2.0"
+repository = "https://github.com/singhraman84/pqdsa-benchmarking"
+readme = "README.md"
+keywords = ["cryptography", "pqdsa", "post-quantum", "signature", "ml-dsa", "fn-dsa", "slh-dsa"]
+categories = ["cryptography"]
+
+[dependencies]
+purecrypto = "0.6.18"
+falcon-rs = "0.2.4"
+dilithium-rs = "0.2.0"
+sha2 = "0.10"
